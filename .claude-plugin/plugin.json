@@ -1,0 +1,10 @@
+{
+  "name": "tickwyn",
+  "displayName": "Tickwyn",
+  "version": "0.1.0",
+  "description": "Automatic per-thread AI working time for Claude Code. Local only: no prompts stored, no network calls.",
+  "author": { "name": "Braivex", "url": "https://braivex.com" },
+  "homepage": "https://tickwyn.braivex.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["time-tracking", "ai-agents", "hooks", "productivity"]
+}

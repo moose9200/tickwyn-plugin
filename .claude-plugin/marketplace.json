@@ -1,0 +1,12 @@
+{
+  "name": "tickwyn",
+  "description": "Tickwyn by Braivex: automatic AI working time",
+  "owner": { "name": "Braivex", "url": "https://braivex.com" },
+  "plugins": [
+    {
+      "name": "tickwyn",
+      "source": "./",
+      "description": "Automatic per-thread AI working time for Claude Code. Local only."
+    }
+  ]
+}
