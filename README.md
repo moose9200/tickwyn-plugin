@@ -1,6 +1,6 @@
 # Tickwyn for Claude Code
 
-<img src="assets/icon.png" width="96" alt="Tickwyn">
+<img src=".claude-plugin/icon.png" width="96" alt="Tickwyn">
 
 
 Tickwyn times each AI turn and thread in Claude Code. When a turn finishes it
