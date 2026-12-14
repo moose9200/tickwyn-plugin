@@ -1,5 +1,8 @@
 # Tickwyn for Claude Code
 
+<img src="assets/icon.png" width="96" alt="Tickwyn">
+
+
 Tickwyn times each AI turn and thread in Claude Code. When a turn finishes it
 shows `AI working time ✓ this task mm:ss · thread mm:ss`. There is nothing to
 start or stop. Times are estimates of active AI working time, not evidence for
