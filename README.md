@@ -12,7 +12,7 @@ and not affiliated with Anthropic. More at https://tickwyn.braivex.com.
 ## Install
 
 ```
-/plugin marketplace add <owner>/tickwyn-plugin
+/plugin marketplace add moose9200/tickwyn-plugin
 /plugin install tickwyn@tickwyn
 ```
 
