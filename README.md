@@ -69,8 +69,9 @@ RemoteCTO/claude-code-timelog, Apache 2.0).
 This repository is also a Cursor plugin (`.cursor-plugin/plugin.json`). It adds
 `beforeSubmitPrompt`, `stop` and `sessionEnd` hooks from `cursor/hooks.json`,
 which run `cursor/timer.cjs`. The Cursor Marketplace listing is pending review;
-until it is live, Cursor's own plugin settings can add it from this repository's
-URL. Cursor has no documented way for a hook to print a line, so times show in
+until it is live, install it from any folder with
+`git clone --depth 1 https://github.com/moose9200/tickwyn-plugin ~/.cursor/plugins/local/tickwyn`
+and reload Cursor (Developer: Reload Window). Cursor has no documented way for a hook to print a line, so times show in
 the Tickwyn VS Code extension status bar. Check it in Customize > Hooks.
 
 ## Gemini CLI
