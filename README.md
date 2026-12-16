@@ -54,3 +54,17 @@ lock contention or malformed input.
 
 See `LICENSE` (draft, all rights reserved) and `NOTICE.md` (inspired by
 RemoteCTO/claude-code-timelog, Apache 2.0).
+
+## Cursor
+
+This repository is also a Cursor plugin (`.cursor-plugin/plugin.json`). It adds
+`beforeSubmitPrompt`, `stop` and `sessionEnd` hooks from `cursor/hooks.json`,
+which run `cursor/timer.cjs`. The Cursor Marketplace listing is pending review;
+until it is live, Cursor's own plugin settings can add it from this repository's
+URL. Cursor has no documented way for a hook to print a line, so times show in
+the Tickwyn VS Code extension status bar. Check it in Customize > Hooks.
+
+## Gemini CLI
+
+Gemini CLI uses its own extension repository:
+`gemini extensions install https://github.com/moose9200/tickwyn-gemini`
