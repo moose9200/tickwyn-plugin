@@ -1,8 +1,8 @@
 {
   "name": "tickwyn",
   "displayName": "Tickwyn",
-  "version": "0.1.0",
-  "description": "Automatic per-thread AI working time for Claude Code. Local only: no prompts stored, no network calls.",
+  "version": "0.2.0",
+  "description": "Automatic per-thread AI working time for Claude Code (local only: no prompts stored, no network calls), plus a track-time skill that opens the Tickwyn chat timer when the Tickwyn connector is added.",
   "author": {
     "name": "Braivex",
     "url": "https://braivex.com"

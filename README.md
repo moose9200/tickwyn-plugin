@@ -27,6 +27,15 @@ Optional status line (replace the path with where the plugin lives):
 { "statusLine": { "type": "command", "command": "node \"/absolute/path/timer.cjs\" status", "refreshInterval": 1 } }
 ```
 
+## Chat timer skill
+
+The `track-time` skill makes Claude open the Tickwyn chat timer (a live stopwatch
+that renders in the conversation) when you ask to track or time your work, and
+resume it when you come back to a thread. It needs the Tickwyn connector: add a
+custom connector with the URL `https://tickwyn.braivex.com/mcp` and sign in with
+Braivex. Without the connector, Claude tells you to add it. Steps:
+https://tickwyn.braivex.com/install.
+
 ## Data handling
 
 - **Reads personal data?** Transiently. Claude Code passes each hook a payload
