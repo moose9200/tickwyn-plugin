@@ -27,6 +27,15 @@ Optional status line (replace the path with where the plugin lives):
 { "statusLine": { "type": "command", "command": "node \"/absolute/path/timer.cjs\" status", "refreshInterval": 1 } }
 ```
 
+## Live clock above the prompt
+
+In the Claude desktop app's Code tab, Cowork tasks and the terminal, a Tickwyn
+row sits above the prompt: `Tickwyn  turn 00:00:12 · session 00:14:03`. It
+ticks every second, the icon spins while Claude works (still under reduced
+motion), and the turn time holds when the turn ends. Nothing to type. It reads
+only the session's own events, writes nothing and makes no network calls.
+Collapse it with the band's `[-]`. Plain claude.ai chat has no place for it.
+
 ## Chat timer skill
 
 The `track-time` skill makes Claude open the Tickwyn chat timer (a live stopwatch
