@@ -22,7 +22,7 @@ const text = async (ui: { find: (q: object) => Promise<{ text?: string } | undef
 const start = async ($: any, on: any) => {
   on('session.start', (_: unknown, e: { cwd: string }) => ({ cwd: e.cwd }))
   on('prompt.submit', () => ({ text: 'hi' }))
-  on('turn.complete', () => ({}))
+  on('turn.complete', () => ({ text: '' }))
   await $.session.start({ cwd: '/', surface: 'desktop', isInteractive: true })
 }
 let turns = 0
