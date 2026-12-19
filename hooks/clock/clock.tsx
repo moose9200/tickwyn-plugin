@@ -1,6 +1,7 @@
 import type { ClientModule } from 'claude-code'
 
-type Props = { now: number; sessionStart: number; turnStart: number | null; turnEnd: number | null; isWorking: boolean }
+// task and thread are AI working time at `now`; they count on only while the task is running.
+type Props = { now: number; task: number; thread: number; running: boolean; paused: boolean }
 type State = { base: number; ticks: number }
 
 const CYAN = '#22d3ee'
@@ -12,7 +13,7 @@ export const hms = (ms: number) => {
   return `${p(Math.floor(s / 3600))}:${p(Math.floor((s % 3600) / 60))}:${p(s % 60)}`
 }
 
-// Ticks once a second on the surface's own clock; the hooks module only hands in the start times.
+// Ticks once a second on the surface's own clock between the hooks module's redraws.
 const Clock: ClientModule<Props, State> = (props, surface) => {
   const { Box, Text } = surface.elements
   if (surface.state === undefined) {
@@ -26,17 +27,14 @@ const Clock: ClientModule<Props, State> = (props, surface) => {
     surface.setState({ base: props.now, ticks: 0 })
   }
   const ticks = surface.state?.base === props.now ? surface.state.ticks : 0
-  const now = props.now + ticks * 1000
-  const start = props.turnStart
-  const running = props.isWorking && start !== null && props.turnEnd === null
-  const turnMs = start === null ? 0 : (props.turnEnd ?? (running ? now : start)) - start
-  const icon = running && !surface.isMotionReduced ? SPIN[ticks % 4] : '◷'
+  const extra = props.running ? ticks * 1000 : 0
+  const icon = props.paused ? '⏸' : props.running && !surface.isMotionReduced ? SPIN[ticks % 4] : '◷'
   return (
     <Box gap="sm">
       <Text color={CYAN} weight="bold">{`${icon} Tickwyn`}</Text>
-      <Text>{`turn ${hms(turnMs)}`}</Text>
+      <Text>{`task ${hms(props.task + extra)}`}</Text>
       <Text dimColor>·</Text>
-      <Text>{`session ${hms(now - props.sessionStart)}`}</Text>
+      <Text>{`thread ${hms(props.thread + extra)}`}</Text>
     </Box>
   )
 }
