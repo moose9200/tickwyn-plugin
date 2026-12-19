@@ -29,11 +29,14 @@ Optional status line (replace the path with where the plugin lives):
 
 ## Live clock above the prompt
 
-In the Claude desktop app's Code tab, Cowork tasks and the terminal, a Tickwyn
-row sits above the prompt: `Tickwyn  turn 00:00:12 · session 00:14:03`. It
-ticks every second, the icon spins while Claude works (still under reduced
-motion), and the turn time holds when the turn ends. Nothing to type. It reads
-only the session's own events, writes nothing and makes no network calls.
+In the Claude desktop app's Code tab, VS Code and the terminal, a Tickwyn row
+sits above the prompt: `Tickwyn  task 00:00:12 · thread 00:14:03`. Both are AI
+working time, the same numbers as the `AI working time` line under each answer
+and the Tickwyn dashboard: it reads the hook timer's own file for this thread,
+so approval waits and idle time are left out and the thread total carries on
+after a resume. It ticks every second while Claude works, shows `⏸` while a
+permission prompt waits, and holds when the task ends. Nothing to type. It
+writes nothing and makes no network calls.
 Collapse it with the band's `[-]`. Plain claude.ai chat has no place for it.
 
 ## Chat timer skill
